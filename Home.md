@@ -1,1 +1,1 @@
-Welcome to the bluecloud wiki!
+Welcome to the BlueCloud wiki!
